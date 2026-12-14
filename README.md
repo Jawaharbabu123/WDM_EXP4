@@ -6,7 +6,7 @@
   application, or physical location into distinct clusters or segments based on various characteristics or behaviors they exhibit. 
   This segmentation allows businesses or organizations to better understand their audience and tailor their strategies, marketing efforts, 
   or services to meet the specific needs and preferences of each cluster.</div>
-  
+
 ### Procedure:
 1) Read the CSV file: Use pd.read_csv to load the CSV file into a pandas DataFrame.
 2) Define Age Groups by creating a dictionary containing age group conditions using Boolean conditions.
